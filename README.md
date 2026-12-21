@@ -39,7 +39,7 @@ language models. Coding since 2019.
 | :---: | :---: | :---: | :---: |
 | **~870** Docker containers | **~400** domains behind nginx edges | **16** GPUs for AI | **290 TB** of HLS video |
 
-Five sites, bastion-only SSH, MinIO S3, self-hosted CI runners, VictoriaMetrics + Grafana,
+Five sites, secure remote access, MinIO S3, self-hosted CI runners, VictoriaMetrics + Grafana,
 runbooks and incident post-mortems. The details are on [igorkhaylov.uz](https://igorkhaylov.uz/en/#infrastructure).
 
 ### Selected work
